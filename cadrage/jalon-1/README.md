@@ -82,6 +82,20 @@ quadrantChart
 
 Aucune alternative n'est à la fois universelle (tous les jetons, plusieurs jeux) et lisible sur la table : LYNX, le plus proche, est fermé et limité à Magic. Nous **créons un nouveau projet** pour le jeton physique, son firmware et son appli. Pour les données, nous **contribuons** à Cockatrice Magic-Token au lieu de construire une base concurrente, et nous évaluons Wyldcard comme base matérielle si sa licence le permet.
 
+## 5. Audit des coûts
+
+Le jeton est une petite liseuse e-paper pilotée par notre application. Nous comparons deux versions :
+
+| | Sans batterie (NFC) | Avec batterie (Bluetooth) |
+|---|---|---|
+| Comment l'image arrive | On pose le téléphone sur le jeton, qui l'alimente | Le téléphone envoie l'image à distance |
+| Budget prototype (port et imprévus compris) | ≈ 65 € | ≈ 110 € |
+| Coût matériel en série (1 000 unités) | ≈ 10 à 18 € | ≈ 12 à 20 € |
+
+Les deux versions restent au-dessus des 5 à 20 € annoncés dans le questionnaire, mais loin des 120 € de LYNX. Nous demandons à l'école **environ 175 €** pour construire les deux prototypes et les comparer à la table avec des joueurs, ou **65 €** pour la seule version sans batterie.
+
+Détail, hypothèses et sources : [audit-cout.md](audit-cout.md).
+
 ## Déclaration d'usage de l'IA
 
 Claude (Anthropic, via Claude Code) a servi à structurer ce README, reformuler l'énoncé, convertir la matrice drawio en schéma Mermaid et rechercher les prix et licences des concurrents (sources citées sous le tableau). Le questionnaire, les schémas et les choix de positionnement sont ceux de l'équipe, qui a relu et validé l'ensemble.
@@ -90,3 +104,5 @@ Claude (Anthropic, via Claude Code) a servi à structurer ce README, reformuler 
 
 - [Gautier Fenaux](fenaux-gautier-contribution-critique.md)
 - [Makhtar Diouf](diouf-makhtar-contribution-critique.md)
+- [Hugo Soares](soares-hugo-contribution-critique.md)
+- [Thibaut Resse](resse-thibaut-contribution-critique.md)
