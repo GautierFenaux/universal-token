@@ -8,7 +8,7 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 
 - **Fonction / organisation** : Développeur Web chez NXO
 - **Profil de joueur** : joueur de Magic: The Gathering
-- **Date** : [jj/mm/2026]
+- **Date** : [15/11/2026]
 - **Canal** : [en personne / visio / message]
 - **Accord pour publication** : [oui]
 
@@ -28,7 +28,7 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 
 - **Fonction / organisation** : créateur de contenu TCG, co-fondateur de la chaîne Val & PL (Magic Arena et multi-TCG)
 - **Profil de joueur** : joueur de Riftbound
-- **Date** : [jj/mm/2026]
+- **Date** : [11/11/2026]
 - **Canal** : Instagram (messages privés)
 - **Accord pour publication** : [oui]
 
@@ -45,10 +45,10 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 
 ## Entretien 3 : Elise Masson
 
-- **Fonction / organisation** : [fonction, organisation]
-- **Profil de joueuse** : joueuse débutante ([jeu pratiqué])
-- **Date** : [jj/mm/2026]
-- **Canal** : [en personne / message]
+- **Fonction / organisation** : Professeur
+- **Profil de joueuse** : joueuse débutante (MTG)
+- **Date** : [29/11/2026]
+- **Canal** : En personne
 - **Accord pour publication** : [oui]
 
 **Ce qu'elle nous a dit**
@@ -63,3 +63,23 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 - Les débutants sont particulièrement touchés : un plateau illisible leur fait prendre de mauvaises décisions. C'est un argument pour rendre le jeu plus accessible aux nouveaux joueurs.
 - Comme Hugues, elle a besoin de représenter plusieurs jetons à la fois.
 - La lisibilité de l'écran est un critère clé, pas un détail : le produit n'a de valeur que s'il est plus facile à lire que la solution actuelle (jeton + dé). L'affichage devra être pensé pour être compris d'un coup d'œil, y compris par l'adversaire et par un débutant (quantité, force, endurance, effets bien visibles), et testé auprès de joueurs.
+
+---
+
+## Entretien 4 : Valentin Bodart
+
+- **Fonction / organisation** : Ami du groupe de jeu 
+- **Profil de joueur** : Magic The Gathering et Riftbound
+- **Date** : [20/11/2026]
+- **Canal** : En personne
+- **Accord pour publication** : [oui]
+
+**Ce qu'il nous a dit**
+- Il n'a pas forcément besoin de cet outil : il n'aime pas trop les gadgets.
+- Il utilise de petites cartes ardoise effaçables avec des feutres pour représenter ses jetons.
+- Il reconnaît que cette solution a ses contraintes : il faut dessiner chaque jeton et penser à prendre son feutre.
+
+**Ce que nous en retenons**
+- Tous les joueurs ne sont pas intéressés : certains préfèrent les solutions simples et non électroniques. Notre produit ne s'adresse pas à tout le monde.
+- Les cartes ardoise sont une vraie alternative, déjà utilisée par 4 répondants sur 13 au questionnaire. Elles font partie de notre paysage concurrentiel.
+- Même un joueur satisfait de sa solution en cite les défauts (dessiner, penser au feutre). Pour le convaincre, notre produit devrait être plus rapide et plus simple qu'une ardoise, et ne pas ressembler à un « gadget » de plus.
