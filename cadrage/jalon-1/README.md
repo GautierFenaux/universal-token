@@ -84,7 +84,15 @@ Aucune alternative n'est à la fois universelle (tous les jetons, plusieurs jeux
 
 ## 5. Audit des coûts
 
-Le jeton est une petite liseuse e-paper **sans batterie** : le téléphone, posé dessus, l'alimente par NFC et y envoie l'image du jeton choisi dans l'application. Un prototype coûte **environ 40 €** (module Waveshare 4,2 pouces NFC). En série sur 1 000 unités, le matériel reviendrait à **10 à 18 € par jeton**, soit un prix de vente de 25 à 50 €. C'est au-dessus des 5 à 20 € annoncés dans le questionnaire, mais loin des 120 € de LYNX. Nous demandons à l'école **environ 65 €** pour un premier prototype fonctionnel, port et imprévus compris.
+Le jeton est une petite liseuse e-paper pilotée par notre application. Nous comparons deux versions :
+
+| | Sans batterie (NFC) | Avec batterie (Bluetooth) |
+|---|---|---|
+| Comment l'image arrive | On pose le téléphone sur le jeton, qui l'alimente | Le téléphone envoie l'image à distance |
+| Budget prototype (port et imprévus compris) | ≈ 65 € | ≈ 110 € |
+| Coût matériel en série (1 000 unités) | ≈ 10 à 18 € | ≈ 12 à 20 € |
+
+Les deux versions restent au-dessus des 5 à 20 € annoncés dans le questionnaire, mais loin des 120 € de LYNX. Nous demandons à l'école **environ 175 €** pour construire les deux prototypes et les comparer à la table avec des joueurs, ou **65 €** pour la seule version sans batterie.
 
 Détail, hypothèses et sources : [audit-cout.md](audit-cout.md).
 

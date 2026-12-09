@@ -1,104 +1,126 @@
 # Premier audit du coût matériel
 
-> Objectif : savoir combien coûte un Universal Token, du prototype jusqu'à la série, et chiffrer la demande de financement à l'école pour un premier prototype.
+> Objectif : comparer le coût de deux versions du Universal Token, avec et sans batterie, du prototype jusqu'à la série, et chiffrer la demande de financement à l'école.
 > Prix relevés le 9 décembre 2026 chez des revendeurs en ligne (sources en bas de page). Les prix en dollars sont convertis au taux d'environ 0,9 € pour 1 $, puis arrondis à l'euro supérieur.
 
 ## En bref
 
-- **Le jeton est une petite liseuse e-paper sans batterie.** Le joueur choisit la carte dans notre application, puis pose son téléphone sur le jeton. Le téléphone alimente l'écran par NFC et y envoie l'image, qui reste affichée sans consommer d'énergie.
-- **Un prototype coûte environ 40 €**, avec un module e-paper NFC du commerce au format d'une carte.
-- **En série (1 000 unités), le matériel coûterait environ 10 à 18 € par jeton**, soit un prix de vente de 25 à 50 €. C'est au-dessus des 5 à 20 € annoncés dans le questionnaire, mais bien en dessous des 120 € de LYNX.
-- **Nous demandons à l'école environ 65 €** pour un premier prototype fonctionnel.
+Le jeton est une petite liseuse e-paper. Dans les deux versions, le joueur choisit le jeton dans **l'application Universal Token** sur son téléphone, puis l'écran l'affiche et le garde sans consommer d'énergie.
 
-## 1. Fonctionnement et hypothèses techniques
-
-1. Le joueur ouvre l'application Universal Token sur son téléphone et choisit un jeton (ou une carte) dans la base de données.
-2. Il approche son téléphone du jeton. Le champ NFC du téléphone **alimente** l'électronique du jeton et lui **transmet** l'image.
-3. L'écran e-paper se met à jour, puis garde l'image **sans aucune alimentation**, aussi longtemps que nécessaire.
-
-| Fonction | Choix pour le prototype | Pourquoi |
+| | Sans batterie (NFC) | Avec batterie (Bluetooth) |
 |---|---|---|
-| Écran et électronique | Module Waveshare 4,2 pouces « NFC-Powered e-Paper », boîtier compris | Il fonctionne sans batterie et sans soudure. Sa taille est proche de celle d'une carte. |
-| Énergie | Aucune : le téléphone alimente le jeton pendant la mise à jour | Pas de batterie à acheter, à recharger, à transporter ou à recycler. |
-| Choix du jeton | Application sur téléphone, NFC obligatoire (iPhone depuis iOS 13, la plupart des Android) | Le téléphone sert à la fois de source d'énergie, d'écran de sélection et de base de données. |
-| Logiciel du prototype | Application officielle Waveshare (NFC E-Tag) pour les premiers tests, puis notre propre application | On valide le matériel avant d'écrire notre code. |
+| Comment l'image arrive | On pose le téléphone sur le jeton, qui est alimenté par le champ NFC | Le téléphone envoie l'image à distance |
+| Prototype seul | ≈ 40 € | ≈ 39 € |
+| **Budget prototype demandé** | **≈ 65 €** | **≈ 110 €** |
+| Coût matériel en série (1 000 unités) | ≈ 10 à 18 € | ≈ 12 à 20 € |
+| Prix de vente probable | 25 à 50 € | 30 à 60 € |
 
-**Comparaison avec une version à batterie.** Un jeton avec batterie, puce Wi-Fi (ESP32) et boutons coûterait environ 39 € en prototype. Il permettrait de changer de jeton sans téléphone, mais demanderait une recharge régulière. La version NFC est plus simple, plus fine, et n'a aucune pièce d'usure.
+Les deux versions restent au-dessus des 5 à 20 € annoncés dans le questionnaire, mais bien en dessous des 120 € de LYNX.
 
-**Lien avec le risque juridique** (soulevé par [Gautier](fenaux-gautier-contribution-critique.md)) : afficher le texte et les caractéristiques du jeton plutôt que l'illustration officielle évite d'utiliser les images de Wizards of the Coast.
+## 1. Les deux versions
 
-## 2. Coût d'un prototype
+**Ce qui est commun.** L'application sert à choisir le jeton dans la base de données, à afficher plusieurs jetons sur un même écran (par exemple « 5 × Soldat 1/1 ») et à suivre leur état. Elle affiche le texte et les caractéristiques du jeton plutôt que l'illustration officielle, ce qui évite d'utiliser les images de Wizards of the Coast (risque soulevé par [Gautier](fenaux-gautier-contribution-critique.md)).
 
-| Composant | Prix | Source |
+| | Sans batterie (NFC) | Avec batterie (Bluetooth) |
 |---|---|---|
-| Module Waveshare 4,2 pouces NFC-Powered e-Paper (boîtier compris) | ≈ 40 € | 38,97 à 39,99 $ chez Waveshare |
-| Téléphone avec NFC | 0 € | Ceux de l'équipe |
-| Application de test (NFC E-Tag, Waveshare) | 0 € | App Store et Android, gratuite |
-| **Total** | **≈ 40 €** | |
+| Matériel du prototype | Module Waveshare 4,2 pouces « NFC-Powered e-Paper », boîtier compris | Écran e-paper 3,7 pouces + carte ESP32-C3 (Bluetooth) + batterie 500 mAh + boîtier imprimé en 3D |
+| Mise à jour | Poser le téléphone sur le jeton quelques secondes (jusqu'à 16 s en couleur) | À distance, depuis le téléphone, sans le poser |
+| Plusieurs jetons | Un par un, en passant le téléphone sur chacun | Tous les jetons de la table depuis l'application |
+| Recharge | Jamais | De temps en temps par USB-C. En veille, la carte ne consomme que 44 µA, donc l'autonomie devrait se compter en semaines ou en mois [à mesurer] |
+| Montage | Aucun, le module est prêt à l'emploi | Soudure et assemblage par l'équipe |
+| Téléphones compatibles | Avec NFC. Certains Samsung, Google et Sony ne marchent pas avec le module 4,2 pouces | Presque tous (Bluetooth Low Energy) |
+| Points forts | Fin, léger, sans entretien, rien ne s'use | Plus pratique en partie, se met à jour sans manipulation |
 
-**Option moins chère :** le module 2,9 pouces coûte 28,19 € chez OpenELAB (revendeur européen), mais il est deux fois plus petit qu'une carte.
-
-## 3. Coût en série : peut-on atteindre 15 € ?
-
-Le module Waveshare sert seulement à prototyper. En série, il faudrait concevoir notre propre circuit. STMicroelectronics publie justement un schéma de référence pour une étiquette e-paper sans batterie alimentée par NFC (note d'application AN5233, puce ST25DV).
-
-Estimation pour 1 000 jetons :
-
-| Poste | Coût par jeton | Base de l'estimation |
-|---|---|---|
-| Écran e-paper 2,9 à 4,2 pouces | 5 à 12 € | Dalles 2,9 pouces à 5,30–5,99 $ par 1 000 (Alibaba). Le 4,2 pouces est plus cher [à vérifier] |
-| Puce NFC qui récupère l'énergie (ST25DV) | ≈ 1 € | [à vérifier sur LCSC] |
-| Microcontrôleur basse consommation | ≈ 1 € | [à vérifier sur LCSC] |
-| Condensateur de stockage et composants passifs | ≈ 0,50 € | Estimation |
-| Circuit imprimé avec antenne gravée, et assemblage | 1 à 2 € | Les frais fixes de JLCPCB deviennent négligeables en volume |
-| Boîtier injecté et emballage | ≈ 1,50 € | Hors moule, qui coûte plusieurs milliers d'euros [à vérifier] |
-| **Coût matériel** | **≈ 10 à 18 €** | |
-
-**Ce que ces chiffres ne comptent pas :** le moule d'injection, les tests de conformité CE (un jeton NFC passif est plus simple à certifier qu'un appareil Wi-Fi [à vérifier]), le montage, la marge des boutiques et la TVA. Le prix de vente vaut souvent 2,5 à 3 fois le coût matériel, **soit 25 à 50 € par jeton**.
-
-**Ce que le NFC fait gagner** par rapport à la version à batterie : pas de batterie (1 à 4 €), pas de circuit de charge ni de prise USB, et des frais de transport moins élevés, puisque les batteries lithium voyagent en matière dangereuse.
-
-## 4. Ce que ça change pour le projet
-
-1. **Le prix déclaré (médiane 15 €) reste difficile à atteindre** pour un jeton complet, même en série. Comme le note [Hugo](soares-hugo-contribution-critique.md), un prix annoncé dans un questionnaire n'est pas forcément le prix payé. Il faut tester l'achat réel en boutique.
-2. **L'application devient indispensable.** Un répondant rejette « une énième application », et notre README présente l'absence d'application obligatoire comme un avantage sur LYNX. Avec le NFC, chaque changement de jeton passe par le téléphone. Il faut soit assumer ce choix, soit rendre l'application très légère. Par exemple, une page web pourrait écrire sur le jeton via Web NFC dans Chrome sur Android (Web NFC ne fonctionne pas sur iPhone) [à vérifier].
-3. **Le temps de mise à jour compte en pleine partie.** Le téléphone doit rester posé sur le jeton pendant le rafraîchissement : quelques secondes en noir et blanc, jusqu'à 16 secondes pour le modèle 4 couleurs. Le prototype doit mesurer si c'est acceptable à la table.
-4. **Un jeton doit en remplacer plusieurs.** L'entretien avec Hugues demande qu'un jeton affiche plusieurs jetons à la fois, avec un compteur. Afficher « 5 × Soldat 1/1 » sur un seul jeton justifie un prix plus élevé que celui d'un jeton en carton.
-
-## 5. Demande de financement à l'école : un prototype
-
-Nous demandons de quoi construire **un seul prototype fonctionnel**, à présenter au jalon suivant. Il servira à vérifier le format à la table, le temps de mise à jour par NFC et la facilité d'usage, avant d'engager plus d'argent.
+## 2. Budget du prototype sans batterie (NFC)
 
 | Poste | Quantité | Coût |
 |---|---|---|
-| Module Waveshare 4,2 pouces NFC-Powered e-Paper | 1 | 40 € |
+| Module Waveshare 4,2 pouces NFC-Powered e-Paper (boîtier compris) | 1 | 40 € |
 | Frais de port | | 15 € [à vérifier au moment de la commande] |
 | **Sous-total** | | **55 €** |
 | Imprévus : colis perdu, droits de douane si l'envoi vient de Chine | | 10 € |
-| **Demande totale** | | **≈ 65 €** |
+| **Total** | | **≈ 65 €** |
 
-**Ce qui ne coûte rien :** les téléphones de l'équipe, l'application de test de Waveshare, et les outils pour développer notre application (Android Studio, Xcode). Pour tester sur iPhone, un compte Apple gratuit suffit. Il ne faudra payer le compte développeur Apple (99 $ par an) que pour publier l'application sur l'App Store.
+**Option moins chère :** le module 2,9 pouces coûte 28,19 € chez OpenELAB (revendeur européen), mais il est deux fois plus petit qu'une carte.
 
-**Et ensuite ?** Si le prototype est concluant, l'étape suivante serait de concevoir notre propre circuit NFC sur le modèle de ST (AN5233) et d'en fabriquer une petite série. Cette étape fera l'objet d'une demande séparée, chiffrée avec un vrai devis.
+## 3. Budget du prototype avec batterie (Bluetooth)
 
-## 6. Limites de cet audit
+| Poste | Quantité | Coût |
+|---|---|---|
+| Écran e-paper 3,7 pouces Good Display GDEY037T03 (1 + 1 de rechange, le verre nu est fragile) | 2 | 24 € |
+| Adaptateur d'écran DESPI-C02 | 1 | 8 € |
+| Carte Seeed XIAO ESP32-C3 (Bluetooth, gère la charge de la batterie) | 1 | 8 € |
+| Batterie LiPo 500 mAh | 1 | 8 € |
+| Interrupteur, fils, connecteurs | 1 lot | 8 € |
+| Bobine de PLA de 1 kg pour le boîtier (0 € si le fablab de l'école fournit le filament) | 1 | 20 € |
+| Frais de port (deux commandes chez des revendeurs européens) | | 20 € |
+| **Sous-total** | | **96 €** |
+| Imprévus (15 %) : casse, composant à racheter | | 14 € |
+| **Total** | | **≈ 110 €** |
 
-- **Ce sont des prix catalogue relevés en ligne**, pas des devis. Les frais de port et les éventuels droits de douane dépendent du revendeur choisi.
-- **Le chiffrage en série** repose sur des prix affichés par des fournisseurs, pas sur un devis négocié. Les prix de la puce NFC, du microcontrôleur et de l'écran 4,2 pouces en volume restent à vérifier. Les coûts du moule et de la certification ne sont pas chiffrés.
-- **Le format 4,2 pouces** n'a pas encore été testé à la table de jeu.
-- **La compatibilité des téléphones** n'est pas garantie : le wiki Waveshare signale que certains téléphones Samsung, Google et Sony ne fonctionnent pas avec le module 4,2 pouces.
+Le jeton lui-même coûte environ 39 € de pièces. Le reste correspond à l'écran de rechange, à la bobine de filament entière et aux frais de port, qui pèsent lourd sur une si petite commande.
+
+## 4. Ce qui ne coûte rien dans les deux cas
+
+- Les téléphones de l'équipe.
+- Les outils pour développer l'application (Android Studio, Xcode) et pour programmer la carte (Arduino ou ESP-IDF).
+- Les tests sur iPhone avec un compte Apple gratuit. Il ne faudra payer le compte développeur Apple (99 $ par an) que pour publier l'application sur l'App Store.
+- Pour la version NFC, l'application de test de Waveshare (NFC E-Tag), qui permet de valider le matériel avant d'écrire notre code.
+
+## 5. Coût en série : peut-on atteindre 15 € ?
+
+Estimation pour 1 000 jetons, avec un circuit imprimé conçu par l'équipe. Pour la version NFC, STMicroelectronics publie un schéma de référence d'étiquette e-paper sans batterie (note d'application AN5233, puce ST25DV).
+
+| Poste | Sans batterie (NFC) | Avec batterie (Bluetooth) |
+|---|---|---|
+| Écran e-paper 2,9 à 4,2 pouces | 5 à 12 € | 5 à 12 € |
+| Électronique | ≈ 2 € (puce NFC ST25DV et microcontrôleur basse consommation [à vérifier]) | ≈ 2 € (module ESP32-C3 [à vérifier]) |
+| Batterie et circuit de charge | — | 1 à 4 € |
+| Composants passifs | ≈ 0,50 € | ≈ 0,50 € |
+| Circuit imprimé et assemblage | 1 à 2 € | 2 à 3 € |
+| Boîtier injecté et emballage | ≈ 1,50 € | ≈ 1,50 € |
+| **Coût matériel** | **≈ 10 à 18 €** | **≈ 12 à 20 €** |
+
+Pour l'écran, les dalles 2,9 pouces se vendent 5,30 à 5,99 $ par 1 000 (Alibaba). Le 4,2 pouces est plus cher [à vérifier].
+
+**Ce que ces chiffres ne comptent pas :** le moule d'injection (plusieurs milliers d'euros [à vérifier]), les tests de conformité CE, le montage, la marge des boutiques et la TVA. Un appareil Bluetooth demande des tests radio, mais un module déjà certifié les réduit. Un jeton NFC passif est sans doute plus simple à certifier [à vérifier]. Le prix de vente vaut souvent 2,5 à 3 fois le coût matériel.
+
+**Un repère :** une étiquette de prix électronique de supermarché en 2,9 pouces, avec pile, puce radio et boîtier, se vend 5,30 à 5,90 $ complète par 1 000. Le plancher industriel d'un petit appareil e-paper existe donc bien à ce niveau.
+
+## 6. Ce que ça change pour le projet
+
+1. **L'application est au cœur du produit.** Elle sert dans les deux versions. Il faudra donc revoir l'argument du README qui présente l'absence d'application comme un avantage sur LYNX, et convaincre les joueurs qui refusent « une énième application » (un répondant du questionnaire). Notre différence avec LYNX se jouera plutôt sur le multi-jeux, l'open source et le prix.
+2. **Le prix déclaré (médiane 15 €) reste difficile à atteindre** pour un jeton complet, même en série. Comme le note [Hugo](soares-hugo-contribution-critique.md), un prix annoncé dans un questionnaire n'est pas forcément le prix payé. Il faut tester l'achat réel en boutique.
+3. **Un jeton doit en remplacer plusieurs.** L'entretien avec Hugues demande qu'un jeton affiche plusieurs jetons à la fois, avec un compteur. Si un jeton à 30 € remplace une pile de jetons, de dés et de papier, la comparaison avec un jeton en carton n'est plus la bonne.
+4. **Le choix entre les deux versions se fera à la table.** La version NFC est moins chère et sans entretien. La version Bluetooth est plus confortable en pleine partie. Seul un test avec des joueurs permettra de trancher.
+
+## 7. Demande de financement à l'école
+
+| Option | Ce qu'elle permet | Montant |
+|---|---|---|
+| A. Prototype sans batterie seul | Tester le principe du NFC et le format 4,2 pouces, sans soudure | ≈ 65 € |
+| B. Prototype avec batterie seul | Tester la mise à jour à distance et mesurer l'autonomie | ≈ 110 € |
+| **C. Les deux prototypes** | **Comparer les deux versions à la table avec des joueurs, puis choisir** | **≈ 175 €** |
+
+L'option C est la plus utile pour décider, car elle compare les deux versions en conditions réelles. Si le budget est serré, l'option A reste la moins chère, et la plus rapide puisqu'il n'y a rien à souder.
+
+## 8. Limites de cet audit
+
+- **Ce sont des prix catalogue relevés en ligne**, pas des devis. Les frais de port et les éventuels droits de douane dépendent du revendeur choisi. Les batteries lithium voyagent en matière dangereuse, ce qui peut coûter plus cher.
+- **Le chiffrage en série** repose sur des prix affichés par des fournisseurs, pas sur un devis négocié. Les prix des puces et de l'écran 4,2 pouces en volume restent à vérifier. Les coûts du moule et de la certification ne sont pas chiffrés.
+- **Les formats 3,7 et 4,2 pouces** n'ont pas encore été testés à la table de jeu.
+- **L'autonomie de la version à batterie** est une estimation à partir de la fiche technique de la carte. Elle doit être mesurée sur le prototype.
 
 ## Sources
 
 Relevés le 9 décembre 2026.
 
-- Modules NFC sans batterie : [Waveshare, liste des e-paper 2,66 à 5 pouces](https://www.waveshare.com/product/displays/e-paper/epaper-2.htm) · [Waveshare 2,9 pouces NFC](https://www.waveshare.com/2.9inch-nfc-powered-e-paper.htm) · [OpenELAB, 2,9 pouces NFC](https://openelab.io/products/nfc-powered-e-paper) · [Wiki Waveshare 4,2 pouces NFC](https://www.waveshare.com/wiki/4.2inch_NFC-Powered_e-Paper) · [Manuel d'utilisation NFC-Powered e-Paper (PDF)](https://files.waveshare.com/upload/d/d7/NFC-Powered%20e-Paper.pdf)
-- Application de test : [NFC E-Tag sur l'App Store](https://apps.apple.com/us/app/nfc-e-tag/id1518982217)
+- Modules NFC sans batterie : [Waveshare, liste des e-paper 2,66 à 5 pouces](https://www.waveshare.com/product/displays/e-paper/epaper-2.htm) · [Waveshare 2,9 pouces NFC](https://www.waveshare.com/2.9inch-nfc-powered-e-paper.htm) · [OpenELAB, 2,9 pouces NFC](https://openelab.io/products/nfc-powered-e-paper) · [Wiki Waveshare 4,2 pouces NFC](https://www.waveshare.com/wiki/4.2inch_NFC-Powered_e-Paper) · [Manuel d'utilisation NFC-Powered e-Paper (PDF)](https://files.waveshare.com/upload/d/d7/NFC-Powered%20e-Paper.pdf) · [Application NFC E-Tag](https://apps.apple.com/us/app/nfc-e-tag/id1518982217)
 - Conception d'un circuit NFC sans batterie : [STMicroelectronics, note d'application AN5233 (PDF)](https://www.st.com/resource/en/application_note/dm00545186-energy-harvesting-with-st25dv-i2c-series-dynamic-nfc-tags-stmicroelectronics.pdf) · [ElectronicsForU, e-paper sans batterie](https://www.electronicsforu.com/electronics-projects/batteryless-e-paper-display)
-- Écrans en volume : [Alibaba, dalles e-paper 2,9 pouces](https://www.alibaba.com/pla/EPD-Electronic-Price-Tag-ESL-E-paper_1600586887605.html) · [Orient Display](https://orientdisplay.com/products/2-9-e-paper-128x296-all-viewing-angle-spi-interface/)
+- Version avec batterie : [Good Display 3,7 pouces (buy-lcd.com)](https://buy-lcd.com/products/37-inch-416x240-e-paper-black-and-white-spi-fast-refresh-electronic-eink-display-screen-esl-gdey037t03) · [Eckstein, 3,7 pouces](https://eckstein-shop.de/GooDisplay-37inch-E-Paper-E-ink-Display-416x240-GDEY037T03-EN) · [LaskaKit, adaptateur DESPI-C02](https://www.laskakit.cz/en/good-display-despi-c02-univerzalni-spi-e-paper-adapter/) · [Fiche technique Seeed XIAO ESP32-C3](https://files.seeedstudio.com/Bazaar/product_pdf/113991054.pdf) · [Eckstein, XIAO ESP32-C3](https://eckstein-shop.de/Seeed-Studio-XIAO-ESP32C3-Tiny-MCU-board-with-Wi-Fi-and-BLE-EN) · [Adafruit LiPo 500 mAh](https://www.adafruit.com/product/1578) · [LipolyBatteries, prix par quantité](https://lipolybatteries.com/product/3-7-500mah-lipo-ultra-thin-battery-lp701747)
+- Écrans et étiquettes en volume : [Alibaba, dalles e-paper 2,9 pouces](https://www.alibaba.com/pla/EPD-Electronic-Price-Tag-ESL-E-paper_1600586887605.html) · [Orient Display](https://orientdisplay.com/products/2-9-e-paper-128x296-all-viewing-angle-spi-interface/) · [Made-in-China, étiquettes ESL 2,9 pouces](https://jhsmartcard.en.made-in-china.com/product/AFKfIaWcZetO/China-2-9-Inch-Electronic-Shelf-Label-E-Link-E-Paper-2-4GHz-ESL-Price-Tag-for-Retail-Store-Warehouse-Supermarket-.html)
 - Circuit imprimé : [JLCPCB, assemblage de prototypes](https://jlcpcb.com/solutions/pcb-prototype-assembly)
-- Version à batterie (comparaison) : [Good Display 3,7 pouces](https://buy-lcd.com/products/37-inch-416x240-e-paper-black-and-white-spi-fast-refresh-electronic-eink-display-screen-esl-gdey037t03) · [Seeed XIAO ESP32-C3](https://files.seeedstudio.com/Bazaar/product_pdf/113991054.pdf) · [Adafruit LiPo 500 mAh](https://www.adafruit.com/product/1578)
 
 ## Usage de l'IA
 
-Claude (Anthropic, via Claude Code) a servi à rechercher les prix des composants, à monter les tableaux et à rédiger le texte. Le choix d'une liseuse NFC sans batterie vient de l'équipe. Les hypothèses techniques restent à valider avec elle.
+Claude (Anthropic, via Claude Code) a servi à rechercher les prix des composants, à monter les tableaux et à rédiger le texte. Le principe du jeton (liseuse pilotée par une application, avec ou sans batterie) vient de l'équipe. Les hypothèses techniques restent à valider avec elle.
