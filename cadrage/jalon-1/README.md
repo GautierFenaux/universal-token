@@ -4,9 +4,9 @@
 
 ## 1. Énoncé en deux phrases
 
-**Problème.** Les joueurs de jeux de cartes à collectionner (Magic: The Gathering en tête, surtout en Commander entre amis) ont du mal à représenter et à suivre les jetons créés en cours de partie, parce que les jetons officiels ne couvrent pas tous les cas (jetons manquants ou copies, jetons propres à une seule carte) et qu'ils improvisent avec des dés, du papier ou des objets ce qui rend le plateau illisible : **46 % des répondants à notre questionnaire (13 réponses) ont déjà eu du mal à suivre une partie ou ont manqué une action**.
+**Problème.** Les joueurs de jeux de cartes à collectionner (Magic: The Gathering en tête, surtout en Commander entre amis) ont du mal à représenter et à suivre les jetons créés en cours de partie, parce que les jetons officiels ne couvrent pas tous les cas (jetons manquants ou copies, jetons propres à une seule carte) et qu'ils improvisent avec des dés, du papier ou des objets ce qui rend le plateau illisible .
 
-**Solution.** Universal Token est un jeton physique open source à écran e-ink posé sur la table qui affiche n'importe quel jeton de plusieurs jeux de cartes ainsi que son état, à partir d'une base de données de jetons ouverte.
+**Solution.** Universal Token est un jeton physique open source à écran e-ink posé sur la table qui affiche n'importe quel jeton de plusieurs jeux de cartes ainsi que ses caractèristiques, à partir d'une application utilisant la technologie nfc.
 
 ## 2. Preuves terrain
 
