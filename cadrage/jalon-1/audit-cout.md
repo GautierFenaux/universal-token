@@ -19,16 +19,23 @@ Les deux versions restent au-dessus des 5 à 20 € annoncés dans le questionna
 
 ## 1. Les deux versions
 
-**Ce qui est commun.** L'application sert à choisir le jeton dans la base de données, à afficher plusieurs jetons sur un même écran (par exemple « 5 × Soldat 1/1 ») et à suivre leur état. Elle affiche le texte et les caractéristiques du jeton plutôt que l'illustration officielle, ce qui évite d'utiliser les images de Wizards of the Coast (risque soulevé par [Gautier](fenaux-gautier-contribution-critique.md)).
+**Ce qui est commun : le parcours dans l'application.**
+
+1. Le joueur importe une image ou en choisit une dans la bibliothèque de l'application.
+2. Il règle les valeurs propres au jeu : force et endurance pour Magic, puissance pour Riftbound, quantité (« 5 × Soldat 1/1 »), état engagé, compteurs…
+3. Il valide, et le jeton se met à jour.
+
+L'image se choisit une fois, mais les valeurs changent souvent en cours de partie. Le plus rapide est donc de ne redessiner que la zone des valeurs (rafraîchissement partiel), en moins d'une seconde, plutôt que de renvoyer l'image entière. Elle affiche le texte et les caractéristiques du jeton plutôt que l'illustration officielle, ce qui évite d'utiliser les images de Wizards of the Coast (risque soulevé par [Gautier](fenaux-gautier-contribution-critique.md)).
 
 | | Sans batterie (NFC) | Avec batterie (Bluetooth) |
 |---|---|---|
 | Matériel du prototype | Module Waveshare 4,2 pouces « NFC-Powered e-Paper », boîtier compris | Écran e-paper 3,7 pouces + carte ESP32-C3 (Bluetooth) + batterie 500 mAh + boîtier imprimé en 3D |
-| Mise à jour | Poser le téléphone sur le jeton quelques secondes (jusqu'à 16 s en couleur) | À distance, depuis le téléphone, sans le poser |
+| Mise à jour complète | Téléphone posé sur le jeton : 4 s de rafraîchissement en 4,2 pouces noir et blanc, plus le transfert, soit environ 5 à 7 s [à mesurer]. Les modèles 4 couleurs montent à 16 s | À distance, sans poser le téléphone : environ 1,5 à 3 s [à mesurer] |
+| Changer seulement une valeur | Impossible avec le module Waveshare, dont le logiciel est fermé et renvoie l'image entière. Possible plus tard avec notre propre circuit | Possible dès le prototype, puisque nous programmons la carte : moins d'une seconde |
 | Plusieurs jetons | Un par un, en passant le téléphone sur chacun | Tous les jetons de la table depuis l'application |
 | Recharge | Jamais | De temps en temps par USB-C. En veille, la carte ne consomme que 44 µA, donc l'autonomie devrait se compter en semaines ou en mois [à mesurer] |
 | Montage | Aucun, le module est prêt à l'emploi | Soudure et assemblage par l'équipe |
-| Téléphones compatibles | Avec NFC. Certains Samsung, Google et Sony ne marchent pas avec le module 4,2 pouces | Presque tous (Bluetooth Low Energy) |
+| Téléphones compatibles | ⚠️ Selon Waveshare, ses modules NFC ne fonctionnent **pas avec les téléphones Samsung, Google et Sony**. Il faut vérifier les téléphones de l'équipe avant de commander. Notre propre circuit (puce ST25DV) lèverait sans doute cette limite [à vérifier] | Presque tous (Bluetooth Low Energy) |
 | Points forts | Fin, léger, sans entretien, rien ne s'use | Plus pratique en partie, se met à jour sans manipulation |
 
 ## 2. Budget du prototype sans batterie (NFC)
