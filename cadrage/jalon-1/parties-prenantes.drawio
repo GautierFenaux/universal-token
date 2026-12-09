@@ -1,0 +1,146 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="parties-prenantes" name="Parties prenantes">
+    <mxGraphModel dx="1338" dy="890" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="880" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Titre -->
+        <mxCell id="title" value="Universal Token : carte des parties prenantes" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="390" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Zones -->
+        <mxCell id="zDecide" value="⚖️ Décident (règles, licences, légitimité)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#f3f0ff;strokeColor=#6c5ce7;verticalAlign=top;fontStyle=1;fontSize=14;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="420" y="50" width="560" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="zSubit" value="😣 Subissent le problème" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#fff5f5;strokeColor=#c0392b;verticalAlign=top;fontStyle=1;fontSize=14;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="250" y="280" width="230" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="zInfl" value="📣 Vendent / influencent" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#f0f7ff;strokeColor=#2980b9;verticalAlign=top;fontStyle=1;fontSize=14;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="940" y="300" width="240" height="370" as="geometry" />
+        </mxCell>
+
+        <!-- Douleur -->
+        <mxCell id="D" value="&lt;b&gt;DOULEUR PRINCIPALE&lt;/b&gt;&lt;br&gt;Plateau illisible,&lt;br&gt;jetons improvisés,&lt;br&gt;actions oubliées&lt;br&gt;&lt;i&gt;46 % des répondants&lt;/i&gt;" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;size=0.12;fillColor=#fde2e2;strokeColor=#c0392b;strokeWidth=2;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="20" y="400" width="200" height="140" as="geometry" />
+        </mxCell>
+
+        <!-- Subissent -->
+        <mxCell id="J" value="&lt;b&gt;Joueurs casual&lt;/b&gt;&lt;br&gt;Commander, parties entre amis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c0392b;" vertex="1" parent="1">
+          <mxGeometry x="265" y="320" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="A" value="&lt;b&gt;Adversaires à la table&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c0392b;" vertex="1" parent="1">
+          <mxGeometry x="265" y="450" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JC" value="&lt;b&gt;Joueurs compétitifs&lt;/b&gt;&lt;br&gt;tournois" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c0392b;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="265" y="580" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Décident -->
+        <mxCell id="O" value="&lt;b&gt;Organisateurs et arbitres&lt;/b&gt;&lt;br&gt;règles de tournoi" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c5ce7;" vertex="1" parent="1">
+          <mxGeometry x="440" y="115" width="170" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="W" value="&lt;b&gt;Éditeurs de jeux de cartes&lt;/b&gt;&lt;br&gt;Wizards of the Coast / Hasbro : Magic: The Gathering&lt;br&gt;Riot Games : Riftbound&lt;br&gt;Konami : Yu-Gi-Oh!&lt;br&gt;Fantasy Flight Games : Star Wars Unlimited&lt;br&gt;Legend Story Studios : Flesh and Blood" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c5ce7;align=center;" vertex="1" parent="1">
+          <mxGeometry x="630" y="85" width="330" height="125" as="geometry" />
+        </mxCell>
+
+        <!-- Produit au centre -->
+        <mxCell id="P" value="&lt;b&gt;🎯 Universal Token&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dff5e1;strokeColor=#27ae60;strokeWidth=3;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="590" y="390" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="E" value="&lt;b&gt;Fournisseurs électroniques&lt;/b&gt;&lt;br&gt;écran e-ink, batterie" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7f8c8d;" vertex="1" parent="1">
+          <mxGeometry x="600" y="640" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Vendent / influencent -->
+        <mxCell id="B" value="&lt;b&gt;Boutiques de jeux&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2980b9;" vertex="1" parent="1">
+          <mxGeometry x="960" y="340" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="C" value="&lt;b&gt;Créateurs de contenu&lt;/b&gt;&lt;br&gt;YouTube, Twitch, Reddit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2980b9;" vertex="1" parent="1">
+          <mxGeometry x="960" y="460" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="F" value="&lt;b&gt;Fabricants d'accessoires&lt;/b&gt;&lt;br&gt;jetons, sleeves, playmats" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2980b9;" vertex="1" parent="1">
+          <mxGeometry x="960" y="580" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Liens douleur -->
+        <mxCell id="eJD" style="endArrow=none;html=1;strokeColor=#c0392b;strokeWidth=2;" edge="1" parent="1" source="J" target="D">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eAD" style="endArrow=none;html=1;strokeColor=#c0392b;strokeWidth=2;" edge="1" parent="1" source="A" target="D">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eJCD" value="moins concerné" style="endArrow=none;html=1;strokeColor=#c0392b;dashed=1;fontColor=#c0392b;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="JC" target="D">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Flux d'argent -->
+        <mxCell id="mJP" value="€ 5-20 € ?" style="html=1;strokeColor=#27ae60;strokeWidth=3;fontColor=#1e8449;labelBackgroundColor=#ffffff;fontStyle=1;exitX=1;exitY=0.75;entryX=0;entryY=0.5;" edge="1" parent="1" source="J" target="P">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mBP" value="€ achat en gros ?" style="html=1;strokeColor=#27ae60;strokeWidth=3;fontColor=#1e8449;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.3;" edge="1" parent="1" source="B" target="P">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mPE" value="€ composants" style="html=1;strokeColor=#27ae60;strokeWidth=3;fontColor=#1e8449;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="P" target="E">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mJB" value="€ boosters, accessoires" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#27ae60;strokeWidth=3;fontColor=#1e8449;labelBackgroundColor=#ffffff;exitX=1;exitY=0.25;entryX=0;entryY=0.25;" edge="1" parent="1" source="J" target="B">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="930" y="335" /><mxPoint x="930" y="355" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mJCB" value="€ inscriptions, boosters" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#27ae60;strokeWidth=3;fontColor=#1e8449;labelBackgroundColor=#ffffff;exitX=1;exitY=0.75;entryX=0;entryY=0.75;" edge="1" parent="1" source="JC" target="B">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="530" y="625" /><mxPoint x="530" y="560" /><mxPoint x="920" y="560" /><mxPoint x="920" y="385" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mBW" value="€" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#27ae60;strokeWidth=3;fontColor=#1e8449;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=1;entryY=0.5;" edge="1" parent="1" source="B" target="W">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1060" y="147" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Décision / règles -->
+        <mxCell id="iWO" value="fixent les règles" style="html=1;dashed=1;strokeColor=#6c5ce7;fontColor=#6c5ce7;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="W" target="O">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iWJ" value="jetons officiels" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#6c5ce7;fontColor=#6c5ce7;labelBackgroundColor=#ffffff;exitX=0.06;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="W" target="J">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="650" y="260" /><mxPoint x="365" y="260" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iOJC" value="autorisé en tournoi ?" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#6c5ce7;fontColor=#6c5ce7;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="O" target="JC">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="235" y="147" /><mxPoint x="235" y="610" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Influence -->
+        <mxCell id="iJCJ" value="prescrit les pratiques" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#2980b9;fontColor=#2980b9;labelBackgroundColor=#fff5f5;exitX=1;exitY=0.33;entryX=1;entryY=0.9;" edge="1" parent="1" source="JC" target="J">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="490" y="600" /><mxPoint x="490" y="374" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iCJ" value="recommande" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#2980b9;fontColor=#2980b9;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0.775;entryY=0;" edge="1" parent="1" source="C" target="J">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="900" y="490" /><mxPoint x="900" y="295" /><mxPoint x="420" y="295" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iFP" value="concurrent ou partenaire" style="html=1;dashed=1;strokeColor=#2980b9;fontColor=#2980b9;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.85;" edge="1" parent="1" source="F" target="P">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Risque juridique -->
+        <mxCell id="rWP" value="risque juridique" style="html=1;dashed=1;strokeColor=#c0392b;fontColor=#c0392b;labelBackgroundColor=#ffffff;exitX=0.45;exitY=1;entryX=0.78;entryY=0;" edge="1" parent="1" source="W" target="P">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Légende -->
+        <mxCell id="legend" value="&lt;b&gt;Légende&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#27ae60&quot;&gt;━━▶&lt;/font&gt; flux d'argent&lt;br&gt;&lt;font color=&quot;#6c5ce7&quot;&gt;┄┄▶&lt;/font&gt; décision / règles&lt;br&gt;&lt;font color=&quot;#2980b9&quot;&gt;┄┄▶&lt;/font&gt; influence&lt;br&gt;&lt;font color=&quot;#c0392b&quot;&gt;┄┄▶&lt;/font&gt; risque juridique&lt;br&gt;&lt;font color=&quot;#c0392b&quot;&gt;━━&lt;/font&gt; subit la douleur&lt;br&gt;&lt;i&gt;? = hypothèse à confirmer en entretien&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fillColor=#fafafa;strokeColor=#bdc3c7;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="20" y="700" width="260" height="150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
