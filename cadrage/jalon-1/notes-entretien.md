@@ -35,21 +35,31 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 **Ce qu'il nous a dit**
 - Il aime avoir toujours les bons jetons sous la main.
 - Un produit comme le nôtre le satisferait.
+- [autres points de l'échange]
 
 **Ce que nous en retenons**
 - Le besoin existe aussi sur Riftbound, pas seulement sur Magic.
+- [à compléter]
 
 ---
 
-## Entretien 3 : [Nom, fonction, organisation]
+## Entretien 3 : Elise Masson
 
-- **Profil de joueur** : [jeu(x) pratiqué(s)]
+- **Fonction / organisation** : [fonction, organisation]
+- **Profil de joueuse** : joueuse débutante ([jeu pratiqué])
 - **Date** : [jj/mm/2026]
-- **Canal** : [en boutique / ...]
+- **Canal** : [en personne / message]
 - **Accord pour publication** : [oui]
 
-**Ce qu'il/elle nous a dit**
-- [...]
+**Ce qu'elle nous a dit**
+- Elle trouve le concept « innovant, simple et efficace ».
+- Elle n'a jamais les bons jetons, et quand elle en a, elle n'en a pas assez.
+- Ce qui la perturbe le plus : quand ses adversaires n'ont pas les jetons, ils utilisent un seul jeton avec des dés pour représenter plusieurs cartes.
+- En tant que débutante, elle a alors du mal à lire le plateau, ce qui affecte ses décisions stratégiques.
+- Elle pense que notre produit pourrait rendre le plateau plus lisible, à condition de bien réfléchir au visuel : l'affichage doit être plus clair qu'un jeton classique avec un dé posé dessus.
 
 **Ce que nous en retenons**
-- [y compris ce qui contredit nos hypothèses]
+- Le problème ne concerne pas seulement le joueur qui crée les jetons : les jetons improvisés gênent aussi ses adversaires. Cela contredit notre carte des parties prenantes, qui classait les adversaires comme « moins concernés ».
+- Les débutants sont particulièrement touchés : un plateau illisible leur fait prendre de mauvaises décisions. C'est un argument pour rendre le jeu plus accessible aux nouveaux joueurs.
+- Comme Hugues, elle a besoin de représenter plusieurs jetons à la fois.
+- La lisibilité de l'écran est un critère clé, pas un détail : le produit n'a de valeur que s'il est plus facile à lire que la solution actuelle (jeton + dé). L'affichage devra être pensé pour être compris d'un coup d'œil, y compris par l'adversaire et par un débutant (quantité, force, endurance, effets bien visibles), et testé auprès de joueurs.
