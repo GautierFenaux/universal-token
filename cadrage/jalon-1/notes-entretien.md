@@ -9,7 +9,7 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 - **Fonction / organisation** : Développeur Web chez NXO
 - **Profil de joueur** : joueur de Magic: The Gathering
 - **Date** : [15/11/2026]
-- **Canal** : [en personne / visio / message]
+- **Canal** : En personne
 - **Accord pour publication** : [oui]
 
 **Ce qu'il nous a dit**
@@ -45,7 +45,7 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 
 ## Entretien 3 : Elise Masson
 
-- **Fonction / organisation** : Professeur
+- **Fonction / organisation** : Professeure
 - **Profil de joueuse** : joueuse débutante (MTG)
 - **Date** : [29/11/2026]
 - **Canal** : En personne
