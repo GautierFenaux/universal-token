@@ -1,0 +1,154 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="matrice-concurrence" name="Matrice de positionnement">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Titre -->
+        <mxCell id="title" value="Universal Token : matrice de positionnement concurrentiel" style="text;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="800" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Quadrants (zone 120..920 x 80..680) -->
+        <mxCell id="q1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="120" y="80" width="400" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="q2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eafaf1;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="520" y="80" width="400" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="q3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fdf2f2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="120" y="380" width="400" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="q4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="520" y="380" width="400" height="300" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lq1" value="Lisible mais limité&lt;br&gt;à une carte" style="text;html=1;align=left;verticalAlign=top;fontColor=#95a5a6;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="130" y="85" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lq2" value="&lt;b&gt;ZONE CIBLE&lt;/b&gt;&lt;br&gt;universel et lisible" style="text;html=1;align=right;verticalAlign=bottom;fontColor=#27ae60;" vertex="1" parent="1">
+          <mxGeometry x="710" y="335" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lq3" value="Ni l'un ni l'autre" style="text;html=1;align=left;verticalAlign=bottom;fontColor=#95a5a6;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="130" y="635" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lq4" value="Universel mais confus&lt;br&gt;à la table" style="text;html=1;align=right;verticalAlign=bottom;fontColor=#95a5a6;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="710" y="635" width="200" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Axes -->
+        <mxCell id="axX" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#2c3e50;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="680" as="sourcePoint" />
+            <mxPoint x="935" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="axY" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#2c3e50;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="680" as="sourcePoint" />
+            <mxPoint x="120" y="65" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="midX" style="endArrow=none;html=1;dashed=1;strokeColor=#bdc3c7;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="680" as="sourcePoint" />
+            <mxPoint x="520" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="midY" style="endArrow=none;html=1;dashed=1;strokeColor=#bdc3c7;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="380" as="sourcePoint" />
+            <mxPoint x="920" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="lblX" value="&lt;b&gt;Spécifique&lt;/b&gt;&lt;br&gt;1 jeton = 1 carte" style="text;html=1;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="120" y="688" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lblX2" value="&lt;b&gt;Universel&lt;/b&gt;&lt;br&gt;1 support = tous les jetons, plusieurs jeux" style="text;html=1;align=right;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="640" y="688" width="280" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lblXt" value="COUVERTURE DES JETONS" style="text;html=1;align=center;verticalAlign=top;fontStyle=1;fontColor=#2c3e50;" vertex="1" parent="1">
+          <mxGeometry x="420" y="688" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="lblY" value="LISIBILITÉ À LA TABLE&lt;br&gt;&lt;span style=&quot;font-weight:normal&quot;&gt;faible ← → forte&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontColor=#2c3e50;rotation=-90;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="355" width="240" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Points : px = 120 + X*800 ; py = 680 - Y*600 -->
+
+        <!-- 1. Statu quo (X .85, Y .20) -->
+        <mxCell id="p1" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2980b9;strokeColor=#1f618d;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="788" y="548" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" value="&lt;b&gt;Statu quo&lt;/b&gt;&lt;br&gt;dés, papier, objets sous la main" style="text;html=1;align=right;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="580" y="540" width="200" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- 2. Jetons officiels (X .10, Y .85) -->
+        <mxCell id="p2" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2980b9;strokeColor=#1f618d;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="188" y="158" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="&lt;b&gt;Jetons officiels&lt;/b&gt;&lt;br&gt;Wizards of the Coast, dans les boosters" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="220" y="150" width="240" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- 3. Jetons effaçables Ultra Pro (X .72, Y .48) -->
+        <mxCell id="p3" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2980b9;strokeColor=#1f618d;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="684" y="380" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" value="&lt;b&gt;Jetons effaçables Ultra Pro&lt;/b&gt;&lt;br&gt;cadre officiel Magic + feutre" style="text;html=1;align=right;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="372" width="210" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- 4. Applis mobiles (X .82, Y .35) -->
+        <mxCell id="p4" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e67e22;strokeColor=#a04000;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="764" y="458" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" value="&lt;b&gt;Applis mobiles de jetons&lt;/b&gt;&lt;br&gt;MTG Token Tracker, Tripling Season&lt;br&gt;&lt;i&gt;hors du plateau&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="794" y="445" width="210" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- 5. LYNX e-ink (X .62, Y .80) -->
+        <mxCell id="p5" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#8e44ad;strokeColor=#5b2c6f;fontColor=#ffffff;fontStyle=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="604" y="188" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" value="&lt;b&gt;LYNX e-ink token&lt;/b&gt; (Kickstarter)&lt;br&gt;Magic seulement, 17 jetons, appli requise&lt;br&gt;&lt;font color=&quot;#c0392b&quot;&gt;&lt;b&gt;concurrent direct&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="634" y="200" width="240" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- 6. Wyldcard (X .45, Y .72) -->
+        <mxCell id="p6" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#8e44ad;strokeColor=#5b2c6f;fontColor=#ffffff;fontStyle=1;dashed=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="468" y="236" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="t6" value="&lt;b&gt;Wyldcard&lt;/b&gt; (open source ?)&lt;br&gt;cartes e-paper sur socle,&lt;br&gt;plateforme sans contenu jetons" style="text;html=1;align=right;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="260" y="225" width="200" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Cible Universal Token (X .92, Y .92) -->
+        <mxCell id="pT" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.star;fillColor=#27ae60;strokeColor=#1e8449;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="838" y="110" width="36" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tT" value="&lt;b&gt;Universal Token&lt;/b&gt;&lt;br&gt;&lt;i&gt;cible&lt;/i&gt;" style="text;html=1;align=right;verticalAlign=middle;fontColor=#1e8449;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="110" width="135" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Légende -->
+        <mxCell id="legend" value="&lt;b&gt;Légende&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#2980b9&quot;&gt;●&lt;/font&gt; physique, sans électronique&lt;br&gt;&lt;font color=&quot;#e67e22&quot;&gt;●&lt;/font&gt; numérique (téléphone)&lt;br&gt;&lt;font color=&quot;#8e44ad&quot;&gt;●&lt;/font&gt; électronique sur la table (e-ink)&lt;br&gt;◌ bord pointillé : open source (à vérifier)&lt;br&gt;&lt;font color=&quot;#27ae60&quot;&gt;★&lt;/font&gt; notre positionnement visé" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fillColor=#fafafa;strokeColor=#bdc3c7;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="80" width="300" height="140" as="geometry" />
+        </mxCell>
+
+        <!-- Justification des axes -->
+        <mxCell id="justif" value="&lt;b&gt;Pourquoi ces axes ?&lt;/b&gt;&lt;br&gt;Ce sont les deux douleurs du questionnaire (13 réponses) :&lt;br&gt;• &lt;b&gt;Couverture&lt;/b&gt; : jetons manquants, jetons « copie », jetons créés par une seule carte.&lt;br&gt;• &lt;b&gt;Lisibilité&lt;/b&gt; : 46 % ont déjà eu du mal à suivre une partie ou manqué une action.&lt;br&gt;&lt;br&gt;&lt;i&gt;Positions estimées par l'équipe, à confirmer en entretien.&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fillColor=#fafafa;strokeColor=#bdc3c7;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="240" width="300" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- Brique open source réutilisable -->
+        <mxCell id="data" value="&lt;b&gt;Hors matrice : brique réutilisable&lt;/b&gt;&lt;br&gt;Cockatrice Magic-Token : base libre (Unlicense) de tous les jetons Magic et des cartes qui les créent.&lt;br&gt;→ piste « contribuer » pour nos données.&lt;br&gt;&lt;font color=&quot;#c0392b&quot;&gt;⚠ les illustrations restent la propriété de Wizards.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fillColor=#eafaf1;strokeColor=#27ae60;arcSize=4;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="460" width="300" height="150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
