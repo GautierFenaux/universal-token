@@ -84,7 +84,7 @@ Aucune alternative n'est à la fois universelle (tous les jetons, plusieurs jeux
 
 ## 5. Audit des coûts
 
-Un prototype coûte **environ 39 € de composants** (écran e-paper 3,7 pouces, ESP32-C3, batterie, boîtier imprimé en 3D). En série sur 1 000 unités, le matériel reviendrait à **12 à 20 € par jeton**, soit un prix de vente de 30 à 60 €. C'est au-dessus des 5 à 20 € annoncés dans le questionnaire, mais loin des 120 € de LYNX. Nous demandons à l'école **environ 780 €** pour fabriquer 5 prototypes puis 10 jetons sur notre propre circuit imprimé, ou **environ 280 €** pour la première phase seule.
+Un prototype coûte **environ 39 € de composants** (écran e-paper 3,7 pouces, ESP32-C3, batterie, boîtier imprimé en 3D). En série sur 1 000 unités, le matériel reviendrait à **12 à 20 € par jeton**, soit un prix de vente de 30 à 60 €. C'est au-dessus des 5 à 20 € annoncés dans le questionnaire, mais loin des 120 € de LYNX. Nous demandons à l'école **environ 110 €** pour construire un premier prototype fonctionnel, écran de rechange et frais de port compris.
 
 Détail, hypothèses et sources : [audit-cout.md](audit-cout.md).
 

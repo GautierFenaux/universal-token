@@ -7,7 +7,7 @@ Je me suis chargé du **[premier audit du coût matériel](audit-cout.md)**. Nou
 - **Des choix techniques de départ** pour pouvoir chiffrer : écran e-paper 3,7 pouces, microcontrôleur ESP32-C3, batterie rechargeable, boîtier imprimé en 3D. Le jeton se pilote par des boutons et par une page web qu'il sert lui-même, donc sans application à installer.
 - **Le coût d'un prototype**, environ 39 € de composants, à partir de prix relevés chez des revendeurs.
 - **Une estimation du coût en série** sur 1 000 unités, soit environ 12 à 20 € de matériel par jeton, que j'ai comparée aux 5 à 20 € annoncés dans notre questionnaire.
-- **Le budget à demander à l'école** : environ 780 € pour 5 prototypes puis 10 jetons sur notre propre circuit, ou environ 280 € pour une première phase seule.
+- **Le budget à demander à l'école** : environ 110 € pour un premier prototype fonctionnel, écran de rechange, frais de port et imprévus compris.
 
 ## Regard critique
 

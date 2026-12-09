@@ -1,13 +1,13 @@
 # Premier audit du coût matériel
 
-> Objectif : savoir combien coûte un Universal Token, du prototype jusqu'à la série, et chiffrer la demande de financement à l'école.
+> Objectif : savoir combien coûte un Universal Token, du prototype jusqu'à la série, et chiffrer la demande de financement à l'école pour un premier prototype.
 > Prix relevés le 9 décembre 2026 chez des revendeurs en ligne (sources en bas de page). Les prix en dollars sont convertis au taux d'environ 0,9 € pour 1 $, puis arrondis à l'euro supérieur.
 
 ## En bref
 
 - **Un prototype coûte environ 40 € de composants**, ce qui confirme l'estimation de 40 à 60 € de nos [preuves terrain](preuves-terrain.md).
 - **En série (1 000 unités), le matériel coûterait environ 12 à 20 € par jeton.** Le prix de vente serait alors de 30 à 60 €, au-dessus des 5 à 20 € annoncés dans le questionnaire, mais bien en dessous des 120 € de LYNX.
-- **Nous demandons à l'école environ 780 €** pour fabriquer 5 prototypes, puis 10 jetons sur un circuit imprimé conçu par nous.
+- **Nous demandons à l'école environ 110 €** pour fabriquer un premier prototype fonctionnel.
 
 ## 1. Hypothèses techniques
 
@@ -68,48 +68,32 @@ Estimation pour 1 000 jetons, avec un circuit imprimé conçu par l'équipe qui 
    - une batterie de 100 à 200 mAh, puisque la veille ne consomme que 44 µA ;
    - un circuit Bluetooth seul (famille nRF52) à la place du Wi-Fi, qui pourrait tenir sur une pile bouton.
 
-## 5. Demande de financement à l'école
+## 5. Demande de financement à l'école : un prototype
 
-### Phase 1 : 5 prototypes en composants du commerce
-
-| Poste | Quantité | Coût |
-|---|---|---|
-| Écrans 3,7 pouces (dont 1 de rechange, le verre est fragile) | 6 | 72 € |
-| Adaptateurs DESPI-C02 | 5 | 37 € |
-| Seeed XIAO ESP32-C3 | 5 | 40 € |
-| Batteries LiPo 500 mAh | 5 | 40 € |
-| Lot de boutons, interrupteurs, fils, connecteurs | 1 | 15 € |
-| Bobine de PLA de 1 kg | 1 | 20 € |
-| Frais de port | | 20 € |
-| **Sous-total phase 1** | | **244 €** |
-
-### Phase 2 : 10 jetons sur notre propre circuit imprimé
+Nous demandons de quoi construire **un seul prototype fonctionnel**, à présenter au jalon suivant. Il servira à vérifier le format à la table, l'autonomie et l'usage sans application avant d'engager plus d'argent.
 
 | Poste | Quantité | Coût |
 |---|---|---|
-| Fabrication et assemblage des circuits (JLCPCB) | 10 | ≈ 200 € (fourchette 100 à 350 €) |
-| Écrans 3,7 pouces | 10 | 100 € |
-| Batteries LiPo | 10 | 70 € |
-| Port, TVA à l'import et douane | | 60 € |
-| **Sous-total phase 2** | | **430 €** |
+| Écran e-paper 3,7 pouces (1 + 1 de rechange, le verre est fragile) | 2 | 24 € |
+| Adaptateur DESPI-C02 | 1 | 8 € |
+| Seeed XIAO ESP32-C3 | 1 | 8 € |
+| Batterie LiPo 500 mAh | 1 | 8 € |
+| Petit lot de boutons, interrupteur, fils, connecteurs | 1 | 8 € |
+| Bobine de PLA de 1 kg (0 € si le fablab de l'école fournit le filament) | 1 | 20 € |
+| Frais de port (deux commandes chez des revendeurs européens) | | 20 € |
+| **Sous-total** | | **96 €** |
+| Imprévus (15 %) : casse, composant à racheter | | 14 € |
+| **Demande totale** | | **≈ 110 €** |
 
-La conception du circuit (KiCad) et le firmware ne coûtent rien d'autre que le temps de l'équipe.
+Le prototype en lui-même coûte environ 39 € (partie 2). Le reste correspond à l'écran de rechange, à la bobine de filament entière et aux frais de port, qui pèsent lourd sur une si petite commande.
 
-### Total
-
-| | Montant |
-|---|---|
-| Phase 1 + phase 2 | 674 € |
-| Imprévus (15 %) : casse, composant épuisé, deuxième version du circuit | 101 € |
-| **Demande totale** | **≈ 780 €** |
-
-**Si l'école préfère commencer petit :** la phase 1 seule, avec 15 % d'imprévus, coûte **environ 280 €**. Elle suffit pour présenter un prototype fonctionnel au jalon suivant et décider ensuite de la phase 2.
+**Et ensuite ?** Si le prototype est concluant, l'étape suivante serait une petite série de 10 jetons sur un circuit imprimé conçu par l'équipe, pour environ 40 à 45 € par jeton. Elle fera l'objet d'une demande séparée, chiffrée avec un vrai devis.
 
 ## 6. Limites de cet audit
 
 - **Ce sont des prix catalogue relevés en ligne**, pas des devis. Les prix chinois n'incluent pas toujours le port, et les batteries lithium voyagent en matière dangereuse, ce qui coûte plus cher.
 - **Le chiffrage en série** repose sur des prix affichés par des fournisseurs, pas sur un devis négocié. Les coûts du moule et de la certification CE ne sont pas chiffrés.
-- **Le coût du circuit de la phase 2** dépend du schéma, qui n'est pas encore dessiné. Le devis en ligne de JLCPCB donnera le prix exact dès que le circuit existera.
+- **Le coût d'une future petite série** dépend du circuit imprimé, qui n'est pas encore dessiné. Le devis en ligne de JLCPCB donnera le prix exact dès que le circuit existera.
 - **Le format 3,7 pouces** n'a pas encore été testé à la table de jeu.
 
 ## Sources
