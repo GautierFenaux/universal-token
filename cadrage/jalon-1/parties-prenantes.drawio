@@ -19,13 +19,13 @@
         <mxCell id="D" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;size=0.12;fillColor=#fde2e2;strokeColor=#c0392b;strokeWidth=2;fontSize=13;" value="&lt;b&gt;DOULEUR PRINCIPALE&lt;/b&gt;&lt;br&gt;Plateau illisible,&lt;br&gt;jetons improvisés,&lt;br&gt;actions oubliées" vertex="1">
           <mxGeometry height="150" width="220" x="20" y="560" as="geometry" />
         </mxCell>
-        <mxCell id="J" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c0392b;fontSize=13;" value="&lt;b&gt;Joueurs casual&lt;/b&gt;&lt;br&gt;Commander, parties entre amis" vertex="1">
+        <mxCell id="J" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c0392b;fontSize=13;" value="&lt;b&gt;Joueurs casual&lt;/b&gt;&lt;br&gt;Commander, parties entre amis&lt;br&gt;&lt;i&gt;&lt;font color=&quot;#c0392b&quot;&gt;utilisent et achètent, forme une autorité prescriptrice&lt;/font&gt;&lt;/i&gt;" vertex="1">
           <mxGeometry height="70" width="220" x="340" y="430" as="geometry" />
         </mxCell>
-        <mxCell id="A" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c0392b;fontSize=13;" value="&lt;b&gt;Adversaires à la table&lt;/b&gt;" vertex="1">
+        <mxCell id="A" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c0392b;fontSize=13;" value="&lt;b&gt;Adversaires à la table&lt;/b&gt;&lt;br&gt;&lt;i&gt;&lt;font color=&quot;#c0392b&quot;&gt;acceptent ou refusent à la table&lt;/font&gt;&lt;/i&gt;" vertex="1">
           <mxGeometry height="70" width="220" x="340" y="600" as="geometry" />
         </mxCell>
-        <mxCell id="JC" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c0392b;dashed=1;fontSize=13;" value="&lt;b&gt;Joueurs compétitifs&lt;/b&gt;&lt;br&gt;tournois" vertex="1">
+        <mxCell id="JC" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c0392b;dashed=1;fontSize=13;" value="&lt;b&gt;Joueurs compétitifs&lt;/b&gt;&lt;br&gt;tournois&lt;br&gt;&lt;i&gt;&lt;font color=&quot;#c0392b&quot;&gt;font référence&lt;/font&gt;&lt;/i&gt;" vertex="1">
           <mxGeometry height="70" width="220" x="340" y="780" as="geometry" />
         </mxCell>
         <mxCell id="O" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c5ce7;fontSize=13;" value="&lt;b&gt;Organisateurs et arbitres&lt;/b&gt;&lt;br&gt;règles de tournoi" vertex="1">
