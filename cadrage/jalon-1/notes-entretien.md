@@ -38,6 +38,7 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 
 **Ce que nous en retenons**
 - Le besoin existe aussi sur Riftbound, pas seulement sur Magic.
+- Même dans un jeu qui compte peu de jetons, l'objet reste utile : là où les jetons sont rares, il peut servir ponctuellement, par exemple une seule fois par partie, pour représenter le jeton qui manque.
 
 ---
 
@@ -66,7 +67,7 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 
 ## Entretien 4 : Valentin Bodart
 
-- **Fonction / organisation** : ami du groupe de jeu
+- **Fonction / organisation** : travaille dans la cybersécurité
 - **Profil de joueur** : Magic The Gathering et Riftbound
 - **Date** : 20/11/2026
 - **Canal** : En personne
@@ -81,3 +82,17 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 - Tous les joueurs ne sont pas intéressés : certains préfèrent les solutions simples et non électroniques. Notre produit ne s'adresse pas à tout le monde.
 - Les cartes ardoise sont une vraie alternative, déjà utilisée par 4 répondants sur 13 au questionnaire. Elles font partie de notre paysage concurrentiel.
 - Même un joueur satisfait de sa solution en cite les défauts (dessiner, penser au feutre). Pour le convaincre, notre produit devrait être plus rapide et plus simple qu'une ardoise, et ne pas ressembler à un « gadget » de plus.
+
+---
+
+## Passage en boutique (10/12/2026)
+
+Échanges courts avec des joueurs en boutique, en plus du questionnaire. Ils ne sont pas comptés comme entretiens.
+
+**Ce qu'ils nous ont dit**
+- Un joueur nous a dit que le produit ne l'intéressait pas du tout.
+- Un autre s'est montré intrigué : il lui est arrivé de devoir gérer plusieurs centaines de jetons dans une même partie.
+
+**Ce que nous en retenons**
+- Le produit ne parle pas à tous les joueurs, ce qui confirme le retour de Valentin.
+- Les parties avec un très grand nombre de jetons sont un cas d'usage fort : un jeton qui affiche une quantité (« 200 × Soldat 1/1 ») y remplace une pile entière, ce qui rejoint la demande d'Hugues et d'Elise.
