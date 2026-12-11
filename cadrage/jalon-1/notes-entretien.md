@@ -8,9 +8,9 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 
 - **Fonction / organisation** : Développeur Web chez NXO
 - **Profil de joueur** : joueur de Magic: The Gathering
-- **Date** : [15/11/2026]
+- **Date** : 15/11/2026
 - **Canal** : En personne
-- **Accord pour publication** : [oui]
+- **Accord pour publication** : oui
 
 **Ce qu'il nous a dit**
 - Il a du mal à gérer les jetons « copie » qu'il crée à partir des cartes de ses adversaires.
@@ -28,18 +28,16 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 
 - **Fonction / organisation** : créateur de contenu TCG, co-fondateur de la chaîne Val & PL (Magic Arena et multi-TCG)
 - **Profil de joueur** : joueur de Riftbound
-- **Date** : [11/11/2026]
+- **Date** : 11/11/2026
 - **Canal** : Instagram (messages privés)
-- **Accord pour publication** : [oui]
+- **Accord pour publication** : oui
 
 **Ce qu'il nous a dit**
 - Il aime avoir toujours les bons jetons sous la main.
 - Un produit comme le nôtre le satisferait.
-- [autres points de l'échange]
 
 **Ce que nous en retenons**
 - Le besoin existe aussi sur Riftbound, pas seulement sur Magic.
-- [à compléter]
 
 ---
 
@@ -47,9 +45,9 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 
 - **Fonction / organisation** : Professeure
 - **Profil de joueuse** : joueuse débutante (MTG)
-- **Date** : [29/11/2026]
+- **Date** : 29/11/2026
 - **Canal** : En personne
-- **Accord pour publication** : [oui]
+- **Accord pour publication** : oui
 
 **Ce qu'elle nous a dit**
 - Elle trouve le concept « innovant, simple et efficace ».
@@ -68,11 +66,11 @@ Notes rédigées par Hugo Soares à partir des échanges. Les personnes interrog
 
 ## Entretien 4 : Valentin Bodart
 
-- **Fonction / organisation** : Ami du groupe de jeu 
+- **Fonction / organisation** : ami du groupe de jeu
 - **Profil de joueur** : Magic The Gathering et Riftbound
-- **Date** : [20/11/2026]
+- **Date** : 20/11/2026
 - **Canal** : En personne
-- **Accord pour publication** : [oui]
+- **Accord pour publication** : oui
 
 **Ce qu'il nous a dit**
 - Il n'a pas forcément besoin de cet outil : il n'aime pas trop les gadgets.

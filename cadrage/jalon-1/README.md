@@ -4,9 +4,9 @@
 
 ## 1. Énoncé en deux phrases
 
-**Problème.** Les joueurs de jeux de cartes à collectionner ont du mal à représenter et à suivre les jetons créés en cours de partie, parce que les jetons officiels ne couvrent pas tous les cas (jetons manquants ou copies, jetons propres à une seule carte) et qu'ils improvisent avec des dés, du papier ou des objets ce qui rend le plateau illisible .
+**Problème.** Les joueurs de jeux de cartes à collectionner ont du mal à représenter et à suivre les jetons créés en cours de partie, parce que les jetons officiels ne couvrent pas tous les cas (jetons manquants ou copies, jetons propres à une seule carte) et qu'ils improvisent avec des dés, du papier ou des objets ce qui rend le plateau illisible : **6 joueurs sur 13 interrogés ont déjà perdu le fil d'une partie ou manqué une action**.
 
-**Solution.** Universal Token est un jeton physique open source à écran e-ink posé sur la table qui affiche n'importe quel jeton de plusieurs jeux de cartes ainsi que ses caractèristiques, à partir d'une application permettant d'avoir le controle sur cet écran.
+**Solution.** Universal Token est un jeton physique open source à écran e-ink posé sur la table qui affiche n'importe quel jeton de plusieurs jeux de cartes ainsi que ses caractéristiques, à partir d'une application mobile qui pilote cet écran.
 
 ## 2. Preuves terrain
 
@@ -71,7 +71,7 @@ quadrantChart
 | 2 | **Jetons officiels** Wizards of the Coast (boosters) | Physique | Partielle, 1 jeton = 1 carte | Forte | Non | Inclus dans les boosters | Non | Jetons manquants, pas de copies, pas d'état |
 | 3 | **Jetons effaçables Ultra Pro** (cadre + feutre) | Physique | Large (on écrit dessus) | Moyenne | Magic | ~6-9 $ les 20 (feutre inclus) | Non | Manuscrit, peu lisible, pas d'illustration |
 | 4 | **Applis mobiles** (MTG Token Tracker, Tripling Season) | Numérique | Large | Faible | Non | Gratuit ou quelques € [à vérifier] | Non (aucun dépôt public trouvé) | Hors du plateau : téléphone à côté du jeu |
-| 5 | **LYNX e-ink token** (Kickstarter) | Électronique e-ink | Magic seulement, 17 jetons | Forte | Non | ~120 € (contribution moyenne Kickstarter : 823 contributeurs, 98 803 €) | Non | **Concurrent direct** : mono-jeu, appli requise |
+| 5 | **LYNX e-ink token** (Kickstarter) | Électronique e-ink | Magic seulement, 17 jetons | Forte | Non | ~120 € (contribution moyenne Kickstarter : 823 contributeurs, 98 803 €) | Non | **Concurrent direct** : mono-jeu, fermé |
 | 6 | **Wyldcard** | Électronique e-paper sur socle | Aucun contenu jetons | Forte | Plateforme générique | Devkit [prix à vérifier] | Oui : code AGPL-3.0 + schémas matériels publiés [licence à confirmer sur le dépôt] | Plateforme sans base de jetons |
 
 **Hors matrice, brique réutilisable :** [Cockatrice Magic-Token](https://github.com/Cockatrice/Magic-Token), base libre (Unlicense) de tous les jetons Magic et des cartes qui les créent. C'est une piste pour **contribuer** plutôt que recréer nos données. ⚠ Les illustrations restent la propriété de Wizards of the Coast.
@@ -84,18 +84,13 @@ Aucune alternative n'est à la fois universelle (tous les jetons, plusieurs jeux
 
 ## 5. Audit des coûts
 
-Le jeton est une petite liseuse e-paper pilotée par notre application. Nous comparons deux versions :
-
-| | Sans batterie (NFC) | Avec batterie (Bluetooth) |
-|---|---|---|
-| Comment l'image arrive | On pose le téléphone sur le jeton, qui l'alimente | Le téléphone envoie l'image à distance |
-| Budget prototype (port et imprévus compris) | ≈ 65 € | ≈ 110 € |
-| Coût matériel en série (1 000 unités) | ≈ 10 à 18 € | ≈ 12 à 20 € |
-
-Les deux versions restent au-dessus des 5 à 20 € annoncés dans le questionnaire, mais loin des 120 € de LYNX. Nous demandons à l'école **environ 175 €** pour construire les deux prototypes et les comparer à la table avec des joueurs, ou **65 €** pour la seule version sans batterie.
+Le jeton retenu est une petite liseuse e-paper **avec batterie, pilotée en Bluetooth par notre application**. Un prototype coûte **environ 41 €** de pièces (écran 4,2 pouces sur une carte Seeed XIAO ePaper EN05), et nous demandons à l'école **environ 62 €**, port, TVA et imprévus compris. En série sur 1 000 unités, le matériel reviendrait à **12 à 22 € par jeton**, soit un prix de vente de 30 à 60 € : au-dessus des 5 à 20 € annoncés au questionnaire, mais loin des 120 € de LYNX. Une version sans batterie alimentée par NFC a été étudiée puis écartée (module fermé, mise à jour lente, téléphones Samsung, Google et Sony incompatibles).
 
 Détail, hypothèses et sources : [audit-cout.md](audit-cout.md).
 
+## Déclaration d'usage de l'IA
+
+Nous avons utilisé Claude (Anthropic, via Claude Code) pour structurer ce README, analyser les réponses au questionnaire, reformuler les textes, convertir la matrice en Mermaid et rechercher les prix, licences et sources des concurrents et des composants (sources citées). L'IA n'a interrogé aucun utilisateur : le questionnaire, les entretiens, les schémas et les choix de positionnement sont ceux de l'équipe, qui a relu et vérifié l'ensemble.
 
 ## Contribution et regard critique
 
