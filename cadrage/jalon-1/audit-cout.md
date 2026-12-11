@@ -15,7 +15,7 @@
 **Le parcours dans l'application :**
 
 1. Le joueur importe une image ou en choisit une dans la bibliothèque de l'application.
-2. Il règle les valeurs propres au jeu : force et endurance pour Magic, puissance pour Riftbound, quantité (« 5 × Soldat 1/1 »), état engagé, compteurs…
+2. Il règle les caractéristiques propres au jeu : force et endurance pour Magic, puissance pour Riftbound, niveau (étoiles), ATK et DEF pour Yu-Gi-Oh!, ainsi que les effets appliqués à la carte. Si le joueur a plusieurs exemplaires identiques, le jeton peut afficher une quantité (« × 4 »).
 3. Il valide, et l'application envoie la mise à jour au jeton en Bluetooth.
 
 L'image se choisit une fois, mais les valeurs changent souvent en cours de partie. Le jeton ne redessine donc que la zone des valeurs (rafraîchissement partiel), en moins d'une seconde, au lieu de recevoir l'image entière à chaque fois. C'est possible parce que nous programmons nous-mêmes la carte.
@@ -83,7 +83,7 @@ Estimation pour 1 000 jetons, avec un circuit imprimé conçu par l'équipe à p
 
 1. **L'application est au cœur du produit.** Il faudra revoir l'argument du README qui présente l'absence d'application comme un avantage sur LYNX, et convaincre les joueurs qui refusent « une énième application » (un répondant du questionnaire). Notre différence avec LYNX se jouera plutôt sur le multi-jeux, l'open source et le prix.
 2. **Le prix déclaré (médiane 15 €) reste difficile à atteindre** pour un jeton complet, même en série. Comme le note [Hugo](soares-hugo-contribution-critique.md), un prix annoncé dans un questionnaire n'est pas forcément le prix payé. Il faut tester l'achat réel en boutique.
-3. **Un jeton doit en remplacer plusieurs.** L'entretien avec Hugues demande qu'un jeton affiche plusieurs jetons à la fois, avec un compteur. Si un jeton à 30 € remplace une pile de jetons, de dés et de papier, la comparaison avec un jeton en carton n'est plus la bonne.
+3. **Un jeton représente une carte.** Il ne remplace pas une pile de jetons différents, mais il affiche toujours l'état à jour de sa carte (caractéristiques, effets, quantité « × 4 »), là où les joueurs empilent aujourd'hui un jeton, des dés et des notes. Sa valeur se joue donc sur la lisibilité, qu'Elise juge décisive en entretien, plus que sur le nombre de jetons remplacés.
 4. **Un kit à monter soi-même** (carte, écran, batterie et fichier du boîtier, environ 30 à 40 €) permet de proposer une offre dès maintenant, sans attendre la série.
 
 ## 6. Piste écartée : un jeton sans batterie alimenté par NFC
