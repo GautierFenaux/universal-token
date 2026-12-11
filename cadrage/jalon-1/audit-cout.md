@@ -16,7 +16,7 @@
 
 1. Le joueur importe une image ou en choisit une dans la bibliothèque de l'application.
 2. Il règle les caractéristiques propres au jeu : force et endurance pour Magic, puissance pour Riftbound, niveau (étoiles), ATK et DEF pour Yu-Gi-Oh!, ainsi que les effets appliqués à la carte. Si le joueur a plusieurs exemplaires identiques, le jeton peut afficher une quantité (« × 4 »).
-3. Il valide, et l'application envoie la mise à jour au jeton en Bluetooth.
+3. Il valide, et l'application envoie la mise à jour au jeton en Bluetooth. (ou en nfc selon la décision finale)
 
 L'image se choisit une fois, mais les valeurs changent souvent en cours de partie. Le jeton ne redessine donc que la zone des valeurs (rafraîchissement partiel), en moins d'une seconde, au lieu de recevoir l'image entière à chaque fois. C'est possible parce que nous programmons nous-mêmes la carte.
 
