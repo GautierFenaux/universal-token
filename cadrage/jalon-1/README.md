@@ -1,33 +1,33 @@
 # Jalon 1 : Problème, terrain et marché
 
-> Projet **Universal Token** · Groupe [N°1] · Rendu le 11 décembre 2026 · tag `jalon-1`
+> Projet **Universal Token** · Groupe 1 · Rendu le 11 décembre 2026 · tag `jalon-1`
 
 ## 1. Énoncé en deux phrases
 
-**Problème.** Les joueurs de jeux de cartes à collectionner (Magic: The Gathering en tête, surtout en Commander entre amis) ont du mal à représenter et à suivre les jetons créés en cours de partie, parce que les jetons officiels ne couvrent pas tous les cas (jetons manquants ou copies, jetons propres à une seule carte) et qu'ils improvisent avec des dés, du papier ou des objets ce qui rend le plateau illisible .
+**Problème.** Les joueurs de jeux de cartes à collectionner ont du mal à représenter et à suivre les jetons créés en cours de partie, parce que les jetons officiels ne couvrent pas tous les cas (jetons manquants ou copies, jetons propres à une seule carte) et qu'ils improvisent avec des dés, du papier ou des objets ce qui rend le plateau illisible .
 
-**Solution.** Universal Token est un jeton physique open source à écran e-ink posé sur la table qui affiche n'importe quel jeton de plusieurs jeux de cartes ainsi que ses caractèristiques, à partir d'une application utilisant la technologie nfc.
+**Solution.** Universal Token est un jeton physique open source à écran e-ink posé sur la table qui affiche n'importe quel jeton de plusieurs jeux de cartes ainsi que ses caractèristiques, à partir d'une application permettant d'avoir le controle sur cet écran.
 
 ## 2. Preuves terrain
 
-**Qui, combien.** Questionnaire en ligne anonyme auprès de joueurs : **13 réponses**, dont 12 jouent surtout à Magic (3 à Riftbound, 1 à Yu-Gi-Oh!). [Résultats détaillés](questionnaire-resultats.md).
+**Qui, combien.** Entre le 11 novembre et le 9 décembre 2026 : **13 réponses** à un questionnaire en ligne (12 jouent à Magic, 3 à Riftbound, 1 à Yu-Gi-Oh!) et **4 entretiens** : Hugues Quentin (développeur web chez NXO, joueur de Magic), Pierre-Louis (créateur de contenu TCG, chaîne Val & PL, joueur de Riftbound), Elise Masson (professeure, joueuse débutante de Magic) et Valentin Bodart (joueur de Magic et Riftbound).
 
 **Ce qui confirme le problème.**
-- **Tout le monde bricole** : 12 sur 13 utilisent des jetons officiels, mais aussi des dés (9), des objets sous la main (7), des jetons imprimés (5) ou une ardoise (4). Les jetons officiels ne suffisent pas.
-- **8 sur 12 (67 %)** déclarent des difficultés avec les jetons : « je n'ai jamais les bons jetons… ou alors pas assez », jetons « copie », jetons créés par une seule carte.
-- **6 sur 13 (46 %)** ont déjà eu du mal à suivre une partie ou manqué une action à cause d'un plateau désorganisé.
-- **8 sur 9** se disent intéressés ou ouverts à une carte électronique de jetons.
+- **Tout le monde bricole** : 12 sur 13 utilisent des jetons officiels, mais aussi des dés (9), des objets sous la main (7) ou une ardoise (4).
+- **8 répondants sur 12** ont des difficultés avec les jetons, et **6 sur 13** ont déjà perdu le fil d'une partie.
+- Les entretiens le confirment : Hugues peine avec les jetons « copie », PL veut toujours avoir les bons jetons sous la main, Elise « n'a jamais les bons jetons, ou pas assez ».
 
 **Ce qui contredit nos hypothèses.**
-- **Prix** : le prix acceptable va de **5 à 20 €, médiane 15 €**, et personne ne va au-delà de 30 €. LYNX, notre concurrent le plus proche, coûte environ 120 €. Un jeton e-ink à moins de 20 € est un vrai défi de coût, ou il faut viser un autre modèle (prix par deck, kit à monter soi-même).
-- **Pas d'appli obligatoire** : un répondant rejette le produit à cause d'« une énième application » sur son téléphone. LYNX en impose une, nous devons l'éviter.
-- **Le problème n'est pas universel** : 7 sur 13 n'ont jamais perdu le fil d'une partie, et 4 sur 12 ne ressentent pas ou peu de difficulté avec les jetons.
+- **Les adversaires souffrent aussi** : Elise, débutante, n'arrive pas à lire le plateau quand ses adversaires représentent plusieurs cartes avec un seul jeton et des dés. Notre carte des parties prenantes les classait « moins concernés ».
+- **Tout le monde ne veut pas d'électronique** : Valentin préfère ses ardoises effaçables aux « gadgets », et un répondant rejette « une énième application ». L'application devra rester très légère.
+- **Le prix** : les répondants annoncent **5 à 20 € par carte**, alors que LYNX a levé près de 99 000 € avec une contribution moyenne d'environ 120 €.
+- **Un besoin limité à certains jeux** : il se concentre sur Magic et Riftbound ; le seul joueur de Yu-Gi-Oh! ne le ressent pas.
 
-**Limites.** 13 réponses, presque uniquement des joueurs de Magic, sans entretien approfondi : ce sont des signaux, pas une preuve de marché. Dépense médiane en accessoires : environ 50 € par an.
+Synthèse complète et liens : [preuves-terrain.md](preuves-terrain.md) · [notes d'entretiens](notes-entretien.md) · [résultats du questionnaire](questionnaire-resultats.md).
 
 ## 3. Carte des parties prenantes
 
-![Carte des parties prenantes](parties-prenantes.svg)
+![Carte des parties prenantes](parties-prenantes.drawio.svg)
 
 Source : [`parties-prenantes.drawio`](parties-prenantes.drawio)
 
@@ -71,7 +71,7 @@ quadrantChart
 | 2 | **Jetons officiels** Wizards of the Coast (boosters) | Physique | Partielle, 1 jeton = 1 carte | Forte | Non | Inclus dans les boosters | Non | Jetons manquants, pas de copies, pas d'état |
 | 3 | **Jetons effaçables Ultra Pro** (cadre + feutre) | Physique | Large (on écrit dessus) | Moyenne | Magic | ~6-9 $ les 20 (feutre inclus) | Non | Manuscrit, peu lisible, pas d'illustration |
 | 4 | **Applis mobiles** (MTG Token Tracker, Tripling Season) | Numérique | Large | Faible | Non | Gratuit ou quelques € [à vérifier] | Non (aucun dépôt public trouvé) | Hors du plateau : téléphone à côté du jeu |
-| 5 | **LYNX e-ink token** (Kickstarter) | Électronique e-ink | Magic seulement, 17 jetons | Forte | Non | ~120 € (contribution moyenne Kickstarter : 300 contributeurs, ~36 700 €) | Non | **Concurrent direct** : mono-jeu, appli requise |
+| 5 | **LYNX e-ink token** (Kickstarter) | Électronique e-ink | Magic seulement, 17 jetons | Forte | Non | ~120 € (contribution moyenne Kickstarter : 823 contributeurs, 98 803 €) | Non | **Concurrent direct** : mono-jeu, appli requise |
 | 6 | **Wyldcard** | Électronique e-paper sur socle | Aucun contenu jetons | Forte | Plateforme générique | Devkit [prix à vérifier] | Oui : code AGPL-3.0 + schémas matériels publiés [licence à confirmer sur le dépôt] | Plateforme sans base de jetons |
 
 **Hors matrice, brique réutilisable :** [Cockatrice Magic-Token](https://github.com/Cockatrice/Magic-Token), base libre (Unlicense) de tous les jetons Magic et des cartes qui les créent. C'est une piste pour **contribuer** plutôt que recréer nos données. ⚠ Les illustrations restent la propriété de Wizards of the Coast.
@@ -96,9 +96,6 @@ Les deux versions restent au-dessus des 5 à 20 € annoncés dans le questionna
 
 Détail, hypothèses et sources : [audit-cout.md](audit-cout.md).
 
-## Déclaration d'usage de l'IA
-
-Claude (Anthropic, via Claude Code) a servi à structurer ce README, reformuler l'énoncé, convertir la matrice drawio en schéma Mermaid et rechercher les prix et licences des concurrents (sources citées sous le tableau). Le questionnaire, les schémas et les choix de positionnement sont ceux de l'équipe, qui a relu et validé l'ensemble.
 
 ## Contribution et regard critique
 
